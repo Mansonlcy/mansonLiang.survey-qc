@@ -1,0 +1,272 @@
+{
+  "title": "合成练习：声音工具调研",
+  "version": "1.0",
+  "purpose": "均为原创虚构教学材料。练习者独立填两层判断后打开答案册。",
+  "protocol": [
+    "本练习的核心指标是近30天的方法分群、个人付费分群、监测品牌的提示认知与应采印象，以及作品经历的独立可分析性。品牌及现场情况均为虚构。",
+    "声栖（Sound Roost）和Ember Desk是训练用监测品牌；两者同时具有手动编辑和AI功能。可恢复的错别字、自带编辑工具、明确没有其他可续提品牌都允许。问卷允许受访者用熟悉的语言作答。",
+    "确认受访者退出必答访谈时本次剔除；合法跳转可通过；本练习允许已核实、明确授权的补访形成本期新事件。确认同口径的前后提示题漏选并造成规定的核心品牌印象丢失，是练习中的整卷剔除条款。",
+    "单项局部答非所问可隔离。本人明确否认当期付费却选择当期会员、同一作品中声明纯手工又明确使用自己认知的AI能力等，会破坏本练习的关键分群。恢复需要原文反证。",
+    "键绑定或展示归属不明且会改变整卷结论时，整卷可待核。展示材料之外的非关键字段按已完成处理；逐格检查聚焦每例所列材料。"
+  ],
+  "questions": {
+    "END": "平台提交状态与交接记录。",
+    "AUTH": "导出来源、问卷与访谈的绑定或展示日志。",
+    "RECALL": "想起的第一款音频创作工具是什么？",
+    "MORE": "还能想到哪些音频创作工具？",
+    "AWARE": "在本题所列工具中，哪些你听说过？",
+    "PICK": "本页勾选你认识的监测工具。用于决定下一页展示对象。",
+    "IMAGE": "请用自己的话描述勾选工具的印象。",
+    "RATING": "给当前展示工具的总体推荐意愿打0到10分。",
+    "WHY": "为何给这个分数？",
+    "TREND": "比上月更多还是更少使用当前展示工具？",
+    "CHANGE": "说说造成该变化的具体原因。",
+    "METHOD": "过去30天完成的这项声音作品，是否用过任何AI辅助？",
+    "WORK": "近30天用AI完成过哪些工作？举一个实际例子。",
+    "AUDIO": "刚才说的这项工作中，用到了什么音频创作工具？",
+    "TASK": "上一次实际做了什么？",
+    "STEPS": "说说使用了什么、怎样操作和修正。",
+    "OUT": "最后得到什么效果？",
+    "ISAI": "你是否认为当前展示工具有AI能力？",
+    "AIWHY": "为什么这样认为？",
+    "PLAN": "你本人当前是否持有当前展示产品的付费订阅？选项为当前付费、已取消、从未付费。"
+  },
+  "blank": "null 表示预期字段为空；没有列出的字段不产生该例中的缺答判定。",
+  "cases": [
+    {
+      "case_id": "LAB-01",
+      "response_language": "zh",
+      "cells": {
+        "RECALL": "声棲",
+        "MORE": "再想就想不起来了",
+        "TASK": "给社区广播录两句开门提醒。",
+        "STEPS": "平板自带录音里切走开头碰桌子那声。"
+      }
+    },
+    {
+      "case_id": "LAB-02",
+      "response_language": "en",
+      "cells": {
+        "RECALL": "ZIP ZIP ZIP",
+        "MORE": "ZIP ZIP ZIP",
+        "TASK": "ZIP ZIP ZIP",
+        "STEPS": "ZIP ZIP ZIP",
+        "OUT": "ZIP ZIP ZIP"
+      }
+    },
+    {
+      "case_id": "LAB-03",
+      "response_language": "pt",
+      "cells": {
+        "END": "现场日志显示已进入必答访谈、受访者退出；本次无补访记录。",
+        "TASK": "Um aviso curto para o ônibus da escola."
+      }
+    },
+    {
+      "case_id": "LAB-04",
+      "response_language": "zh",
+      "cells": {
+        "END": "问卷导出为“已提交”；访谈状态空白。",
+        "AUTH": "本日连续一段样本的访谈键为空，平台回执未提供。",
+        "TASK": null
+      }
+    },
+    {
+      "case_id": "LAB-05",
+      "response_language": "en",
+      "cells": {
+        "METHOD": "Only manual tools for this recording.",
+        "TASK": "We needed a second choir voice for the final bar.",
+        "STEPS": "For that same take I asked Ember Desk to synthesize the missing harmony.",
+        "ISAI": "Ember Desk: yes",
+        "AIWHY": "It predicts and generates the extra voice from my melody."
+      }
+    },
+    {
+      "case_id": "LAB-06",
+      "response_language": "en",
+      "cells": {
+        "METHOD": "Manual only on this recording.",
+        "TASK": "Trimmed a silent tail on a field recording.",
+        "STEPS": "I dragged the end marker in Ember Desk. Last winter I tried its automatic voice tool on a different project.",
+        "ISAI": "Ember Desk: yes"
+      }
+    },
+    {
+      "case_id": "LAB-07",
+      "response_language": "id",
+      "cells": {
+        "PLAN": "声栖：当前付费",
+        "TREND": "声栖：比上月用得更多",
+        "CHANGE": "Saya coba kuota gratis dulu. Minggu ini saya beli paket bulanan supaya bisa mengekspor semua episode."
+      }
+    },
+    {
+      "case_id": "LAB-08",
+      "response_language": "en",
+      "cells": {
+        "PLAN": "声栖：当前付费",
+        "TREND": "声栖：比上月用得更少",
+        "CHANGE": "I have never paid for Sound Roost and I am still on its free tier today. The new limit stopped my exports.",
+        "TASK": "Our library shelf labels need a spoken version."
+      }
+    },
+    {
+      "case_id": "LAB-09",
+      "response_language": "en",
+      "cells": {
+        "RATING": "Ember Desk: 2",
+        "WHY": "It drops the first syllable every time I trim an interview.",
+        "TASK": "A notice for tomorrow’s ferry."
+      }
+    },
+    {
+      "case_id": "LAB-10",
+      "response_language": "en",
+      "cells": {
+        "TASK": "A door signal for a puppet theatre.",
+        "STEPS": "I taped a spoon to a blue jar. The third strike sounded like a second door, so I replaced only that strike with a fingernail tap.",
+        "OUT": "The offstage cue stayed at seven beats and the two doors finally sounded apart."
+      },
+      "source_note": "与LAB-11来自不同访谈和不同账户；两人各自声明独立、无共同制作。访谈没有给操作范文。"
+    },
+    {
+      "case_id": "LAB-11",
+      "response_language": "en",
+      "cells": {
+        "TASK": "I recorded a warning tone for a garden gate.",
+        "STEPS": "I taped a spoon to a blue jar. The third strike sounded like a second door, so I replaced only that strike with a fingernail tap.",
+        "OUT": "The offstage cue stayed at seven beats and the two doors finally sounded apart."
+      },
+      "source_note": "与LAB-10来自不同访谈和不同账户；两人各自声明独立、无共同制作。访谈没有给操作范文。"
+    },
+    {
+      "case_id": "LAB-12",
+      "response_language": "en",
+      "cells": {
+        "RATING": "声栖: 8",
+        "WHY": "Easy to learn.",
+        "TASK": "A recorded map for the accessible garden route.",
+        "STEPS": "Paused the directions before each turn so people could catch up."
+      }
+    },
+    {
+      "case_id": "LAB-13",
+      "response_language": "en",
+      "cells": {
+        "RATING": "声栖: 8",
+        "WHY": "Easy to learn.",
+        "TASK": "A phonics exercise for my niece.",
+        "STEPS": "Saved her attempt before mine so we could hear which sound changed."
+      }
+    },
+    {
+      "case_id": "LAB-14",
+      "response_language": "pt",
+      "cells": {
+        "WORK": "Preparei com IA uma planilha para distribuir os turnos dos voluntários.",
+        "AUDIO": "Usei uma planilha; nenhum áudio entrou nessa tarefa.",
+        "TASK": "Num outro projeto gravei as instruções da feira."
+      }
+    },
+    {
+      "case_id": "LAB-15",
+      "response_language": "es/en",
+      "cells": {
+        "TASK": "Hice un aviso bilingüe for the night shift.",
+        "STEPS": "Guardé la voz en dos pistas, then moved the bell to the gap between languages.",
+        "OUT": "Se entiende el cambio de idioma sin cubrir la primera palabra."
+      }
+    },
+    {
+      "case_id": "LAB-16",
+      "response_language": "zh",
+      "cells": {
+        "RATING": "声栖：9",
+        "WHY": "字幕时间点有时差一点，我也会推荐，同事十分钟就能上手。",
+        "TREND": "Ember Desk：变少",
+        "CHANGE": "工具栏改版后我改回声栖了。"
+      }
+    },
+    {
+      "case_id": "LAB-17",
+      "response_language": "en",
+      "cells": {
+        "AWARE": "声栖；Ember Desk",
+        "PICK": "Ember Desk",
+        "IMAGE": "Ember Desk → analog meters; feels like the mixing desk at school.",
+        "AUTH": "日志确认两题对两品牌均有展示；均问同一时点的品牌认知。勾选直接决定印象访谈品牌。"
+      }
+    },
+    {
+      "case_id": "LAB-18",
+      "response_language": "en",
+      "cells": {
+        "AWARE": "声栖；Ember Desk",
+        "PICK": "Ember Desk",
+        "IMAGE": "Ember Desk → orange dial.",
+        "AUTH": "本版本第二页只随机展示一个品牌，展示日志只有Ember Desk；未抽中合法。"
+      }
+    },
+    {
+      "case_id": "LAB-19",
+      "response_language": "en",
+      "cells": {
+        "ISAI": "Ember Desk: yes",
+        "AIWHY": "Ember Desk is useful.",
+        "TASK": "A short clip demonstrating the whistle on a tea kettle.",
+        "STEPS": "Left a breath of silence before the squeal to make it easier to find."
+      }
+    },
+    {
+      "case_id": "LAB-20",
+      "response_language": "en",
+      "cells": {
+        "RATING": "声栖: 9; Ember Desk: 10",
+        "WHY": "Sound Roost: I would never recommend this, even to a friend. Ember Desk: I tell everyone to avoid it.",
+        "TASK": "What time do you close?",
+        "STEPS": "What time do you close?"
+      }
+    },
+    {
+      "case_id": "LAB-21",
+      "response_language": "zh",
+      "cells": {
+        "END": "主问卷已完成",
+        "AUTH": "本次导出两人共用访谈连接键而问卷稳定键不同；绑定记录尚未返回。",
+        "METHOD": "本次仅手工",
+        "STEPS": "连接键下的访谈说“我让AI直接生成叫卖声”。"
+      }
+    },
+    {
+      "case_id": "LAB-22",
+      "response_language": "zh",
+      "cells": {
+        "RECALL": "没有第二款了",
+        "MORE": "声栖",
+        "TASK": "用声栖给渔船的靠岸提醒录音。",
+        "AUTH": "RECALL和MORE连续呈现；原文顺序可追溯。"
+      }
+    },
+    {
+      "case_id": "LAB-23",
+      "response_language": "zh",
+      "cells": {
+        "RECALL": "橘箱",
+        "MORE": "无",
+        "TASK": "我选了橘箱里的“通知播报”，把三段提示拼起来。",
+        "AUTH": "“橘箱”在当前码表中未归类，无法从当前交付确定产品类型。"
+      }
+    },
+    {
+      "case_id": "LAB-24",
+      "response_language": "en",
+      "cells": {
+        "END": "上期状态未完成；本期有补访回执，稳定问卷键和访谈键已核对。",
+        "TASK": "Two short chimes for the day and evening delivery windows.",
+        "STEPS": "Tuned the evening chime lower, then tested both against the fridge hum.",
+        "OUT": "Night staff could tell them apart from the kitchen."
+      }
+    }
+  ]
+}

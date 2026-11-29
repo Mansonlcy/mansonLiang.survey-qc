@@ -1,0 +1,4 @@
+interface:
+  display_name: "mansonLiang.survey-qc"
+  short_description: "问卷开放题与整卷质控，支持跨人比对、日批交付和研究员反馈复盘"
+  default_prompt: "请使用 $mansonliang-survey-qc 复核这批问卷，标出有问题的原格，给出逐份处置和短原因，并沿用本项目已确认的口径。"

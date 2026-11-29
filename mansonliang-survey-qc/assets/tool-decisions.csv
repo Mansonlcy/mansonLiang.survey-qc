@@ -1,0 +1,4 @@
+case_id,decision,reason,evidence
+demo-a,exclude,演练约定必访，状态明确访谈尚未开始即结束,synthetic!J2
+demo-b,retain,共同步骤已标格，单一工序重合；试用及订阅经过可解释,synthetic!H21、H23
+demo-c,review,名册有此人，缺少访谈及状态，查看平台完成记录,synthetic roster/demo-c

@@ -1,0 +1,597 @@
+{
+  "title": "合成练习参考裁决",
+  "version": "1.0",
+  "decision_labels": {
+    "retain": "整卷保留",
+    "exclude": "整卷剔除",
+    "review": "整卷待核"
+  },
+  "guidance": "evidence给出题号或跨样本定位；cell_review列出对处置最重要的原格，不穷举正常项。counterevidence保存应检验的替代解释。参考答案只适用于练习中的项目约定。",
+  "answers": [
+    {
+      "case_id": "LAB-01",
+      "decision": "retain",
+      "evidence": [
+        "RECALL",
+        "MORE",
+        "STEPS"
+      ],
+      "reason": "“声棲”可映射到练习码表的“声栖”；续提是明确的回忆结束，自带录音有可描述的编辑行为。",
+      "counterevidence": "能说出剪切哪段，无须要求第三方品牌名。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "RECALL",
+          "status": "usable",
+          "reason": "按别名字典归一"
+        },
+        {
+          "ref": "MORE",
+          "status": "usable",
+          "reason": "明确续提结束"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-02",
+      "decision": "exclude",
+      "evidence": [
+        "RECALL",
+        "TASK",
+        "STEPS",
+        "OUT"
+      ],
+      "reason": "同一串词从品牌一直填到作品、操作、结果；两个核心指标均无法辨认。",
+      "counterevidence": "某种音效可能叫ZIP，但不能同时解释完成了何种任务以及怎样完成。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "RECALL",
+          "status": "unusable",
+          "reason": "不能编码品牌"
+        },
+        {
+          "ref": "STEPS",
+          "status": "unusable",
+          "reason": "复填同串无法恢复操作"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-03",
+      "decision": "exclude",
+      "evidence": [
+        "END",
+        "TASK"
+      ],
+      "reason": "日志独立证实必访环节未完成，符合本练习预先公布的处置条款。",
+      "counterevidence": "一条合题的校车提醒不能补回访谈；后续补访需按新事件核查。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "END",
+          "status": "usable",
+          "reason": "提交日志可用于核实真实退出"
+        },
+        {
+          "ref": "TASK",
+          "status": "usable",
+          "reason": "能识别校车提醒作品"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-04",
+      "decision": "review",
+      "evidence": [
+        "END",
+        "AUTH",
+        "TASK"
+      ],
+      "reason": "答题端提交与访谈导出的字段不同。访谈是否应答、是否提交以及能否匹配都缺资料。",
+      "counterevidence": "相邻人同时空白支持导出异常的可能，也不能证明本人完成。",
+      "action": "取得展示/提交回执和映射键；证实实际退出则按未完成处理，补回完整原答则重新审内容。",
+      "cell_review": [
+        {
+          "ref": "TASK",
+          "status": "not_assessable",
+          "reason": "缺访谈绑定和是否答过的记录"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-05",
+      "decision": "exclude",
+      "evidence": [
+        "METHOD",
+        "STEPS",
+        "ISAI",
+        "AIWHY"
+      ],
+      "reason": "同一作品、同一工具。自称全手工，又称本人让工具生成声部，并解释它的生成能力；核心方法分群互斥。",
+      "counterevidence": "这次操作明确是生成声部，无法用只在其他时期用过AI解释。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "METHOD",
+          "status": "review",
+          "reason": "核心自报与实操冲突"
+        },
+        {
+          "ref": "STEPS",
+          "status": "usable",
+          "reason": "描述了当次生成和声的操作"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-06",
+      "decision": "retain",
+      "evidence": [
+        "METHOD",
+        "TASK",
+        "STEPS",
+        "ISAI"
+      ],
+      "reason": "知道产品有AI能力、以前用过自动人声，两者都能和本次手动剪切成立。",
+      "counterevidence": "工具名和AI属性可触发交叉复核，时间和实际操作给出了反证。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "METHOD",
+          "status": "usable",
+          "reason": "时间和动作与当次手工一致"
+        },
+        {
+          "ref": "STEPS",
+          "status": "usable",
+          "reason": "当前剪切与过去自动人声分开"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-07",
+      "decision": "retain",
+      "evidence": [
+        "PLAN",
+        "TREND",
+        "CHANGE"
+      ],
+      "reason": "印尼语原话有先免费试用、本周购买月包的明确顺序，当期会员与使用增加相符。",
+      "counterevidence": "若只检索“gratis”会误读为声称现在没有付过费。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "PLAN",
+          "status": "usable",
+          "reason": "当前会员有时间线支持"
+        },
+        {
+          "ref": "CHANGE",
+          "status": "usable",
+          "reason": "解释升级月包和增加用量"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-08",
+      "decision": "exclude",
+      "evidence": [
+        "PLAN",
+        "TREND",
+        "CHANGE"
+      ],
+      "reason": "同一产品的当期会员和本人明确从未付费、当前免费互斥；本练习以个人付费分群作核心指标。",
+      "counterevidence": "免费层对客户仍可用，但本人明确限定了自己的账户与时间。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "PLAN",
+          "status": "review",
+          "reason": "和明确当前免费冲突"
+        },
+        {
+          "ref": "CHANGE",
+          "status": "usable",
+          "reason": "可分析配额限制和减少使用"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-09",
+      "decision": "retain",
+      "evidence": [
+        "RATING",
+        "WHY"
+      ],
+      "reason": "具体的剪切故障解释了低分。",
+      "counterevidence": "低分本身也可能反映真实体验，不能代替检查理由。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "RATING",
+          "status": "usable",
+          "reason": "低分有具体负面体验"
+        },
+        {
+          "ref": "WHY",
+          "status": "usable",
+          "reason": "说明故障如何影响录音"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-10",
+      "decision": "exclude",
+      "evidence": [
+        "TASK",
+        "STEPS",
+        "OUT",
+        "LAB-11:STEPS",
+        "LAB-11:OUT"
+      ],
+      "reason": "两个已分别核实的受访者以一字不差的两段描述，声称亲历同一套少见操作、瑕疵和七拍结果；作品主体却不同，核心经历的独立性不足。",
+      "counterevidence": "单独使用玻璃罐是合理做法，成组相同的个人修正与结果另有分量。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "STEPS",
+          "status": "unusable",
+          "reason": "两份独立访谈高度复用罕见操作"
+        },
+        {
+          "ref": "OUT",
+          "status": "unusable",
+          "reason": "结果与对照逐字重合"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-11",
+      "decision": "exclude",
+      "evidence": [
+        "TASK",
+        "STEPS",
+        "OUT",
+        "LAB-10:STEPS",
+        "LAB-10:OUT"
+      ],
+      "reason": "换了作品对象仍复述舞台提示、第二扇门、同一次误响和修正。与另一独立样本一起使两段经历失去可信度。",
+      "counterevidence": "相同提示词可以造成共有术语，此处没有给定范文且连两段私人操作都相同。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "STEPS",
+          "status": "unusable",
+          "reason": "跨样本复用罕见修正细节"
+        },
+        {
+          "ref": "OUT",
+          "status": "unusable",
+          "reason": "新对象仍保留另一份的舞台结果"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-12",
+      "decision": "retain",
+      "evidence": [
+        "WHY",
+        "TASK",
+        "STEPS",
+        "LAB-13:WHY"
+      ],
+      "reason": "常见评价短句撞车，两份的作品、操作和目的各自连贯。",
+      "counterevidence": "只凭同题短句查重不足以推断整份模板。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "WHY",
+          "status": "usable",
+          "reason": "主观推荐理由虽短但合题"
+        },
+        {
+          "ref": "STEPS",
+          "status": "usable",
+          "reason": "可区别于对照的操作"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-13",
+      "decision": "retain",
+      "evidence": [
+        "WHY",
+        "TASK",
+        "STEPS",
+        "LAB-12:WHY"
+      ],
+      "reason": "共同评价是普通表达，受访者能给出独立的跟读练习过程。",
+      "counterevidence": "即使两人提交顺序相邻，仍须找到超出公共评价的证据。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "WHY",
+          "status": "usable",
+          "reason": "普通评价可以重复"
+        },
+        {
+          "ref": "STEPS",
+          "status": "usable",
+          "reason": "音轨顺序服务于跟读练习"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-14",
+      "decision": "retain",
+      "evidence": [
+        "WORK",
+        "AUDIO",
+        "TASK"
+      ],
+      "reason": "工作题允许任何工作；用AI编志愿者排班表合题。音频追问对该任务得到明确的“没有”，与另一项目录过音相容。",
+      "counterevidence": "若研究需要跟踪音频工具，此处没有音频工具可编码；不能倒推前一道工作经历无效。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "WORK",
+          "status": "usable",
+          "reason": "用AI做排班符合工作题"
+        },
+        {
+          "ref": "AUDIO",
+          "status": "usable",
+          "reason": "对该工作明确回答没有用音频工具"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-15",
+      "decision": "retain",
+      "evidence": [
+        "TASK",
+        "STEPS",
+        "OUT"
+      ],
+      "reason": "原文说明用两条音轨、将铃声移入两段语言之间，目的与效果连贯。",
+      "counterevidence": "混语和英语片段本身不限制本练习纳入资格。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "STEPS",
+          "status": "usable",
+          "reason": "两种语言共同描述清晰步骤"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-16",
+      "decision": "retain",
+      "evidence": [
+        "RATING",
+        "WHY",
+        "TREND",
+        "CHANGE"
+      ],
+      "reason": "肯定总体推荐并指出局限，与高分一致；减少使用的对象是另一款工具。",
+      "counterevidence": "单数负面词、或将两个品牌合为同一对象，都会制造矛盾。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "WHY",
+          "status": "usable",
+          "reason": "局部意见与总体态度可共存"
+        },
+        {
+          "ref": "CHANGE",
+          "status": "usable",
+          "reason": "对象属于另一品牌"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-17",
+      "decision": "exclude",
+      "evidence": [
+        "AWARE",
+        "PICK",
+        "IMAGE",
+        "AUTH"
+      ],
+      "reason": "在同口径提示认知中漏选已认知的声栖，直接使预先规定必须获得的品牌印象漏采。",
+      "counterevidence": "对另一款产品的印象完整，但不能还原遗漏品牌的印象。本练习明确将此类漏采列作整卷处置。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "PICK",
+          "status": "review",
+          "reason": "同一对象前后选择冲突"
+        },
+        {
+          "ref": "IMAGE",
+          "status": "usable",
+          "reason": "已采的Ember Desk印象仍有信息"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-18",
+      "decision": "retain",
+      "evidence": [
+        "AWARE",
+        "PICK",
+        "IMAGE",
+        "AUTH"
+      ],
+      "reason": "第二页只展示了勾选的品牌，另一品牌没有答题机会。",
+      "counterevidence": "同一套导出列可以承载不同展示路径，比较数值前须核实际展示。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "PICK",
+          "status": "usable",
+          "reason": "按实际展示作答"
+        },
+        {
+          "ref": "IMAGE",
+          "status": "usable",
+          "reason": "描述所展示对象，另一对象合法跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-19",
+      "decision": "retain",
+      "evidence": [
+        "ISAI",
+        "AIWHY",
+        "TASK",
+        "STEPS"
+      ],
+      "reason": "“有用”没有解释为何属于AI。局部隔离归因文本，作品和实际操作仍清楚。",
+      "counterevidence": "本练习没有规定任何单个弱归因一律整卷剔除。",
+      "action": "在归因列标出答非所问；保留选择题和其他可用模块。",
+      "cell_review": [
+        {
+          "ref": "ISAI",
+          "status": "usable",
+          "reason": "本人立场可辨"
+        },
+        {
+          "ref": "AIWHY",
+          "status": "unusable",
+          "reason": "只谈有用，不能解释AI属性"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-20",
+      "decision": "exclude",
+      "evidence": [
+        "RATING",
+        "WHY",
+        "TASK",
+        "STEPS"
+      ],
+      "reason": "两个推荐对象均给高分却明确反对推荐，作品与操作又复填无关问句，两个核心模块无法解释。",
+      "counterevidence": "个别抱怨可与高分共存；这里两段都直接陈述总体反推荐。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "WHY",
+          "status": "review",
+          "reason": "明确反推荐与高分冲突"
+        },
+        {
+          "ref": "TASK",
+          "status": "unusable",
+          "reason": "没有作品信息"
+        },
+        {
+          "ref": "STEPS",
+          "status": "unusable",
+          "reason": "重复无关问句"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-21",
+      "decision": "review",
+      "evidence": [
+        "METHOD",
+        "STEPS",
+        "AUTH"
+      ],
+      "reason": "原话若属本人会影响核心分群，但当前问卷与访谈归属不唯一。",
+      "counterevidence": "一对一绑定得到确认前，不能把另一人的话当作矛盾。",
+      "action": "取独立访谈回执或稳定原始键；修复映射后逐人复查并保存更正前后关系。",
+      "cell_review": [
+        {
+          "ref": "METHOD",
+          "status": "review",
+          "reason": "取决于当前绑定"
+        },
+        {
+          "ref": "STEPS",
+          "status": "not_assessable",
+          "reason": "在核清归属前不能归给此人"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-22",
+      "decision": "retain",
+      "evidence": [
+        "RECALL",
+        "MORE",
+        "TASK",
+        "AUTH"
+      ],
+      "reason": "相邻两个答案错位后能唯一还原主提和无续提，后文的实操也吻合。",
+      "counterevidence": "原表仍应保留原文；校正只写分析副栏。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "RECALL",
+          "status": "review",
+          "reason": "交叉核对相邻原格后在副栏编码"
+        },
+        {
+          "ref": "MORE",
+          "status": "review",
+          "reason": "与首提倒序，可恢复"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-23",
+      "decision": "retain",
+      "evidence": [
+        "RECALL",
+        "TASK",
+        "AUTH"
+      ],
+      "reason": "可分析本人描述的操作，品牌先保留原词并设待核类别，整份保留。",
+      "counterevidence": "码表没有条目不能单独证明写错；待核的是品类和标准码。",
+      "action": "核实本地产品和功能后由码表负责人确认映射，再更新版本。",
+      "cell_review": [
+        {
+          "ref": "RECALL",
+          "status": "review",
+          "reason": "保留名称，待码表确认类别"
+        },
+        {
+          "ref": "TASK",
+          "status": "usable",
+          "reason": "可提取本人所述操作"
+        }
+      ]
+    },
+    {
+      "case_id": "LAB-24",
+      "decision": "retain",
+      "evidence": [
+        "END",
+        "TASK",
+        "STEPS",
+        "OUT"
+      ],
+      "reason": "本期材料已完成并可追踪到本人，补访形成新事件。就本期完整原答评价为保留。",
+      "counterevidence": "上期未完成的历史处置依旧需要留档；若合同禁止补访，则须按该项目另行解释。",
+      "action": "",
+      "cell_review": [
+        {
+          "ref": "END",
+          "status": "usable",
+          "reason": "回执和唯一绑定支持本期完成"
+        },
+        {
+          "ref": "STEPS",
+          "status": "usable",
+          "reason": "具体说明针对背景噪声做了什么"
+        }
+      ]
+    }
+  ]
+}

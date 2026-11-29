@@ -1,0 +1,27 @@
+response_id,respondent_key,comparison_group,question_id,question_text,answer_text,language,source_ref
+demo-a.first_video,demo-a,first_video,first_video,Name a tool for first_video,LensKit,en,synthetic!B2
+demo-a.more_video,demo-a,more_video,more_video,Name a tool for more_video,None,en,synthetic!C2
+demo-a.first_image,demo-a,first_image,first_image,Name a tool for first_image,PencilBox,en,synthetic!D2
+demo-a.more_image,demo-a,more_image,more_image,Name a tool for more_image,InkPad,en,synthetic!E2
+demo-a.assistant,demo-a,assistant,assistant,Name a tool for assistant,Maple,en,synthetic!F2
+demo-b.first_video,demo-b,first_video,first_video,Name a tool for first_video,LensKit,en,synthetic!B3
+demo-b.more_video,demo-b,more_video,more_video,Name a tool for more_video,None,en,synthetic!C3
+demo-b.first_image,demo-b,first_image,first_image,Name a tool for first_image,PencilBox,en,synthetic!D3
+demo-b.more_image,demo-b,more_image,more_image,Name a tool for more_image,InkPadd,en,synthetic!E3
+demo-b.assistant,demo-b,assistant,assistant,Name a tool for assistant,Juno,en,synthetic!F3
+demo-old.first_video,demo-old,first_video,first_video,Name a tool for first_video,LimeCut,en,synthetic!B4
+demo-old.more_video,demo-old,more_video,more_video,Name a tool for more_video,LimeCut,en,synthetic!C4
+demo-old.first_image,demo-old,first_image,first_image,Name a tool for first_image,LimeCut,en,synthetic!D4
+demo-old.more_image,demo-old,more_image,more_image,Name a tool for more_image,Cloud,en,synthetic!E4
+demo-old.assistant,demo-old,assistant,assistant,Name a tool for assistant,Birch,en,synthetic!F4
+demo-a.work,demo-a,work,work,Describe your work.,"I draft tour cards.
+I export two label layers before painting the brass edge.",en,synthetic!H20
+demo-b.work,demo-b,work,work,Describe your work.,"I illustrate props.
+I export two label layers before painting the brass edge.",en,synthetic!H21
+demo-a.cost,demo-a,cost,cost,Tell us about the cost.,The trial covered two prints. I subscribed last Friday.,en,synthetic!H22
+demo-b.cost,demo-b,cost,cost,Tell us about the cost.,先使用试用额度打印，周五购买订阅。,zh,synthetic!H23
+demo-old.work,demo-old,work,work,Describe your work.,I sketch in the margins of my notebook.,en,synthetic!H24
+demo-b.empty,demo-b,empty,empty,Add an optional comment.,,en,synthetic!H25
+demo-a.status,demo-a,audit,completion,Required interview complete?,Stopped before the required interview began.,en,synthetic!J2
+demo-b.liking,demo-b,liking,liking,What did you like?,Easy to use.,en,synthetic!K3
+demo-b.recommend,demo-b,recommend,recommend,Why recommend it?,Easy to use.,en,synthetic!L3
