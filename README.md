@@ -4,7 +4,7 @@
 
 ## 安装
 
-从[私有仓库发布页](https://github.com/Mansonlcy/mansonLiang.survey-qc/releases/tag/v1.0.0)下载 `mansonLiang.survey-qc-v1.0.0.zip`，解压后将整个 `mansonliang-survey-qc` 文件夹放进当前 Codex 项目的 `.agents/skills/` 下。最终路径应为 `.agents/skills/mansonliang-survey-qc/SKILL.md`。重新打开项目聊天。包名和界面名保留作者拼写，技术调用名采用小写与连字符。
+从[公开发布页](https://github.com/Mansonlcy/mansonLiang.survey-qc/releases/tag/v1.0.0)下载 `mansonLiang.survey-qc-v1.0.0.zip`，解压后将整个 `mansonliang-survey-qc` 文件夹放进当前 Codex 项目的 `.agents/skills/` 下。最终路径应为 `.agents/skills/mansonliang-survey-qc/SKILL.md`。重新打开项目聊天。包名和界面名保留作者拼写，技术调用名采用小写与连字符。
 
 ## 第一次使用
 
