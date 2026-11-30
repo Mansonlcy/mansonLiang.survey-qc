@@ -1,0 +1,774 @@
+{
+  "description": "虚构教学答案。按题册所给业务口径裁决；证据字串引用本例字段或另一例的字段。",
+  "answers": [
+    {
+      "case_id": "BND-01",
+      "decision": "exclude",
+      "evidence": [
+        "FIRST",
+        "MORE",
+        "JOB",
+        "OP"
+      ],
+      "reason": "两类核心问题均未获得工具或工作经历。",
+      "counterevidence": "生词可能是品牌；各轮均无用途、设备类别或场景支持。",
+      "action": "记录原格及受损指标，按练习口径剔除。",
+      "cell_review": [
+        {
+          "ref": "FIRST",
+          "status": "unusable",
+          "reason": "两类核心问题均未获得工具或工作经历。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-02",
+      "decision": "retain",
+      "evidence": [
+        "FIRST",
+        "MORE",
+        "DEVICE",
+        "OP"
+      ],
+      "reason": "型号在本版码表且操作相符，续提也已结束。",
+      "counterevidence": "含字母数字的短串可代表真实工具。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "FIRST",
+          "status": "usable",
+          "reason": "型号在本版码表且操作相符，续提也已结束。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-03",
+      "decision": "retain",
+      "evidence": [
+        "FIRST",
+        "GOAL",
+        "JOB"
+      ],
+      "reason": "助手的排床模式在监测范围，用途答到获取灵感便满足题意。",
+      "counterevidence": "末尾杂字不影响已表达的用途，题目允许简答。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "GOAL",
+          "status": "usable",
+          "reason": "助手的排床模式在监测范围，用途答到获取灵感便满足题意。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-04",
+      "decision": "exclude",
+      "evidence": [
+        "FIRST",
+        "MORE",
+        "GOAL",
+        "JOB",
+        "OP",
+        "STATUS"
+      ],
+      "reason": "工具与实际工作、步骤均无可识别信息。",
+      "counterevidence": "一处数字需看语境；这里两项核心任务都失效，且已排除导出损坏。",
+      "action": "记录原格及受损指标，按练习口径剔除。",
+      "cell_review": [
+        {
+          "ref": "JOB",
+          "status": "unusable",
+          "reason": "工具与实际工作、步骤均无可识别信息。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-05",
+      "decision": "retain",
+      "evidence": [
+        "LABEL",
+        "CHANGE",
+        "WHY"
+      ],
+      "reason": "同一迁移解释两款产品相反的变化，各自都能编码。",
+      "counterevidence": "重复提日历有同一真实事件支撑。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "WHY",
+          "status": "usable",
+          "reason": "同一迁移解释两款产品相反的变化，各自都能编码。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-06",
+      "decision": "exclude",
+      "evidence": [
+        "LABEL",
+        "CHANGE",
+        "WHY",
+        "OP"
+      ],
+      "reason": "两条核心理由都指向无关的第三款。",
+      "counterevidence": "比较竞品本可解释迁移，但本人明确排除了联系。",
+      "action": "记录原格及受损指标，按练习口径剔除。",
+      "cell_review": [
+        {
+          "ref": "WHY",
+          "status": "unusable",
+          "reason": "两条核心理由都指向无关的第三款。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-07",
+      "decision": "retain",
+      "evidence": [
+        "COLLAB",
+        "AI",
+        "PICK",
+        "OP"
+      ],
+      "reason": "“协作”题未限定人机，共享批注和手动操作相容。",
+      "counterevidence": "产品是否包含自动功能不能代替本人这次的实际做法。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "COLLAB",
+          "status": "usable",
+          "reason": "“协作”题未限定人机，共享批注和手动操作相容。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-08",
+      "decision": "exclude",
+      "evidence": [
+        "PICK",
+        "COLLAB",
+        "AI",
+        "JOB"
+      ],
+      "reason": "同一工作明确使用AI生成，与先前纯手动互斥。",
+      "counterevidence": "由人挑选最终方案仍不能消除生成步骤。",
+      "action": "记录原格及受损指标，按练习口径剔除。",
+      "cell_review": [
+        {
+          "ref": "PICK",
+          "status": "unusable",
+          "reason": "同一工作明确使用AI生成，与先前纯手动互斥。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-09",
+      "decision": "retain",
+      "evidence": [
+        "LABEL",
+        "SCORE",
+        "RWHY",
+        "EXPERIENCE"
+      ],
+      "reason": "按显示锚点解码后评分与态度吻合，最后一句批评的是访谈。",
+      "counterevidence": "逆向编码和带预设的追问造成了表面矛盾。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "SCORE",
+          "status": "usable",
+          "reason": "按显示锚点解码后评分与态度吻合，最后一句批评的是访谈。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-10",
+      "decision": "exclude",
+      "evidence": [
+        "LABEL",
+        "SCORE",
+        "RWHY",
+        "CHECK"
+      ],
+      "reason": "两款同品牌推荐态度分别与分数互斥，复述后核心态度仍无法编码。",
+      "counterevidence": "高分同时提缺点可成立；明确反对总体推荐不能这样解释。",
+      "action": "记录原格及受损指标，按练习口径剔除。",
+      "cell_review": [
+        {
+          "ref": "SCORE",
+          "status": "unusable",
+          "reason": "两款同品牌推荐态度分别与分数互斥，复述后核心态度仍无法编码。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-11",
+      "decision": "retain",
+      "evidence": [
+        "FIRST",
+        "MORE",
+        "DEVICE",
+        "OP"
+      ],
+      "reason": "旧称可恢复，聊天附属功能也有实际用途。",
+      "counterevidence": "设备品牌未说出，仍能保留附属工具编码。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "DEVICE",
+          "status": "usable",
+          "reason": "旧称可恢复，聊天附属功能也有实际用途。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-12",
+      "decision": "retain",
+      "evidence": [
+        "FIRST",
+        "DEVICE",
+        "JOB",
+        "CHECK"
+      ],
+      "reason": "首提疑似品类外，其他品牌实例可分析；整卷保留。",
+      "counterevidence": "对可疑品类的推断不能直接写成正式码表。",
+      "action": "品类负责人核原词和登记器用途，确认后更新对应码表版本。",
+      "cell_review": [
+        {
+          "ref": "FIRST",
+          "status": "review",
+          "reason": "首提疑似品类外，其他品牌实例可分析；整卷保留。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-13",
+      "decision": "retain",
+      "evidence": [
+        "LANG",
+        "JOB",
+        "OP",
+        "LABEL"
+      ],
+      "reason": "葡语原文写在纸上用铅笔画每个苗床，再转录尺寸，能恢复真实做法。",
+      "counterevidence": "译文占位符不能当原始答卷乱码。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "JOB",
+          "status": "usable",
+          "reason": "葡语原文写在纸上用铅笔画每个苗床，再转录尺寸，能恢复真实做法。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-14",
+      "decision": "review",
+      "evidence": [
+        "STATUS",
+        "CHECK",
+        "JOB"
+      ],
+      "reason": "关键访谈的归属会决定整卷去留。",
+      "counterevidence": "任何一段文字完整都不能证明属于这一位。",
+      "action": "索取稳定问卷键、访谈UID和实际语种的一一映射后重审。",
+      "cell_review": [
+        {
+          "ref": "JOB",
+          "status": "review",
+          "reason": "关键访谈的归属会决定整卷去留。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-15",
+      "decision": "exclude",
+      "evidence": [
+        "OP",
+        "RESULT",
+        "BND-16:OP",
+        "BND-16:RESULT",
+        "BND-16:CHECK"
+      ],
+      "reason": "两人声称独立作业，却在两题复用整套罕见布置、错误及修复。",
+      "counterevidence": "两人身份已核实，现场未使用共享脚本或同一作品。无法用这些证据认定最初作者。",
+      "action": "记录原格及受损指标，按练习口径剔除。",
+      "cell_review": [
+        {
+          "ref": "OP",
+          "status": "unusable",
+          "reason": "两人声称独立作业，却在两题复用整套罕见布置、错误及修复。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-16",
+      "decision": "exclude",
+      "evidence": [
+        "OP",
+        "RESULT",
+        "CHECK",
+        "BND-15:OP",
+        "BND-15:RESULT"
+      ],
+      "reason": "与另一份独立访问复用同一少见错误和多步修复，损害核心经历独立性。",
+      "counterevidence": "工具有公共功能仍难解释个人瑕疵和修改细节同时逐字吻合。",
+      "action": "记录原格及受损指标，按练习口径剔除。",
+      "cell_review": [
+        {
+          "ref": "RESULT",
+          "status": "unusable",
+          "reason": "与另一份独立访问复用同一少见错误和多步修复，损害核心经历独立性。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-17",
+      "decision": "retain",
+      "evidence": [
+        "JOB",
+        "OP",
+        "RESULT",
+        "LABEL",
+        "BND-18:RESULT"
+      ],
+      "reason": "公共验收语可相同，本人任务、操作可区分。",
+      "counterevidence": "独立结果句应召回，但同一句本身不足判废。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "RESULT",
+          "status": "usable",
+          "reason": "公共验收语可相同，本人任务、操作可区分。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-18",
+      "decision": "retain",
+      "evidence": [
+        "JOB",
+        "OP",
+        "RESULT",
+        "LABEL",
+        "BND-17:RESULT"
+      ],
+      "reason": "公共短语嵌在具体交接记录中，工作明显不同。",
+      "counterevidence": "查整行完全一致可能遗漏片段；应展开上下文。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "OP",
+          "status": "usable",
+          "reason": "公共短语嵌在具体交接记录中，工作明显不同。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-19",
+      "decision": "retain",
+      "evidence": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "JOB",
+        "OP",
+        "BND-20:F1"
+      ],
+      "reason": "五个短槽位有四个同位相同，工作和操作可区分。",
+      "counterevidence": "明确“无”保留作续提结束；常见首提加无续提可以自然重合。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "F2",
+          "status": "usable",
+          "reason": "五个短槽位有四个同位相同，工作和操作可区分。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-20",
+      "decision": "retain",
+      "evidence": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "JOB",
+        "OP",
+        "BND-19:F1"
+      ],
+      "reason": "同序值得入候选，其余经历支持单独保留。",
+      "counterevidence": "只按续提字符长度筛查，会把这种应对读的短序列漏掉。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "F4",
+          "status": "usable",
+          "reason": "同序值得入候选，其余经历支持单独保留。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-21",
+      "decision": "retain",
+      "evidence": [
+        "PICK",
+        "CHECK",
+        "IMP"
+      ],
+      "reason": "同选后还能分品牌说明具体功能，设备也只记录检查项目。",
+      "counterevidence": "硬规则若有，须核本版资格、展示与实际命中。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "IMP",
+          "status": "usable",
+          "reason": "同选后还能分品牌说明具体功能，设备也只记录检查项目。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-22",
+      "decision": "exclude",
+      "evidence": [
+        "PICK",
+        "CHECK",
+        "IMP"
+      ],
+      "reason": "已批准的硬条件完整命中。",
+      "counterevidence": "另一题能答到功能并未解除这个条款；显示数或版本不同就须重新判断。",
+      "action": "记录原格及受损指标，按练习口径剔除。",
+      "cell_review": [
+        {
+          "ref": "PICK",
+          "status": "unusable",
+          "reason": "已批准的硬条件完整命中。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-23",
+      "decision": "retain",
+      "evidence": [
+        "CHECK",
+        "PICK",
+        "IMP",
+        "JOB"
+      ],
+      "reason": "已确认的停问解释了空格，其他模块按实际原答评估。",
+      "counterevidence": "停问范围有日期和组别，不能沿用到其他版本。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "IMP",
+          "status": "not_applicable",
+          "reason": "已确认的停问解释了空格，其他模块按实际原答评估。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-24",
+      "decision": "review",
+      "evidence": [
+        "PICK",
+        "IMP",
+        "CHECK"
+      ],
+      "reason": "本人是否退出与程序是否停问均未证实，后果不同。",
+      "counterevidence": "成片缺失提示程序问题，不能据此确认该人一定被展示或一定没被展示。",
+      "action": "取得上线版本、该人实际展示和提交日志，识别程序缺口或本人中断。",
+      "cell_review": [
+        {
+          "ref": "IMP",
+          "status": "review",
+          "reason": "本人是否退出与程序是否停问均未证实，后果不同。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-25",
+      "decision": "retain",
+      "evidence": [
+        "FIRST",
+        "WHY",
+        "EXPERIENCE",
+        "CHECK"
+      ],
+      "reason": "投诉对应访谈过程，属于可分析的体验。",
+      "counterevidence": "负面语气并未否认做过前述工作。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "EXPERIENCE",
+          "status": "usable",
+          "reason": "投诉对应访谈过程，属于可分析的体验。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-26",
+      "decision": "exclude",
+      "evidence": [
+        "LABEL",
+        "GOAL",
+        "JOB",
+        "OP",
+        "RESULT"
+      ],
+      "reason": "连续追问是留空占位文字，无法恢复独立工作经历。",
+      "counterevidence": "一般用途仍可编码，但没有补回本次工作的过程与结果。证据不证明作者身份。",
+      "action": "记录原格及受损指标，按练习口径剔除。",
+      "cell_review": [
+        {
+          "ref": "JOB",
+          "status": "unusable",
+          "reason": "连续追问是留空占位文字，无法恢复独立工作经历。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-27",
+      "decision": "retain",
+      "evidence": [
+        "FIRST",
+        "LABEL",
+        "PICK",
+        "OP"
+      ],
+      "reason": "能说出名称和认不出图标属于不同测量。",
+      "counterevidence": "同口径正式认知漏选且漏采核心印象的情形另有条款。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "PICK",
+          "status": "usable",
+          "reason": "能说出名称和认不出图标属于不同测量。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-28",
+      "decision": "retain",
+      "evidence": [
+        "LABEL",
+        "PAY",
+        "PICK",
+        "WHY"
+      ],
+      "reason": "有付费权益与个人支出为零可同时成立。",
+      "counterevidence": "若题目明确问本人当前是否自费，则须重新对齐。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "PAY",
+          "status": "usable",
+          "reason": "有付费权益与个人支出为零可同时成立。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-29",
+      "decision": "retain",
+      "evidence": [
+        "LABEL",
+        "JOB",
+        "CHECK"
+      ],
+      "reason": "按已确认的正确组别保留，另记转组事件。",
+      "counterevidence": "原工作组减少一人不能直接计入质量废卷。",
+      "action": "登记原组别、目标组、确认来源和生效批次。",
+      "cell_review": [
+        {
+          "ref": "JOB",
+          "status": "usable",
+          "reason": "按已确认的正确组别保留，另记转组事件。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-30",
+      "decision": "retain",
+      "evidence": [
+        "LABEL",
+        "JOB",
+        "OP",
+        "RESULT"
+      ],
+      "reason": "志愿活动解释专业做法，任务、操作和结果连贯。",
+      "counterevidence": "本职行业或专业文风本身均不足归因为代写。",
+      "action": "保留整卷，依照原格记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "JOB",
+          "status": "usable",
+          "reason": "志愿活动解释专业做法，任务、操作和结果连贯。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-31",
+      "decision": "exclude",
+      "evidence": [
+        "PICK",
+        "LABEL",
+        "DEVICE",
+        "JOB",
+        "CHECK"
+      ],
+      "reason": "同一周同一项目，一处确认生成、一处否认任何助手，两种分群互斥。",
+      "counterevidence": "若是泛指听过AI或另一次工作就可并存，复问已固定范围。",
+      "action": "记录核心字段及本版处置依据，整卷剔除。",
+      "cell_review": [
+        {
+          "ref": "PICK",
+          "status": "unusable",
+          "reason": "同一周同一项目，一处确认生成、一处否认任何助手，两种分群互斥。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-32",
+      "decision": "retain",
+      "evidence": [
+        "PICK",
+        "LABEL",
+        "DEVICE",
+        "JOB"
+      ],
+      "reason": "明确否认AI工具，与纯手工分支和本次操作一致。",
+      "counterevidence": "若题目问所有传统和智能工具，须按那个题干重新解释否定。",
+      "action": "保留整卷，逐项记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "DEVICE",
+          "status": "usable",
+          "reason": "明确否认AI工具，与纯手工分支和本次操作一致。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-33",
+      "decision": "retain",
+      "evidence": [
+        "PICK",
+        "DEVICE",
+        "AI",
+        "OP"
+      ],
+      "reason": "认可品牌有AI能力与当次只用手动测量可以并存。",
+      "counterevidence": "若本人明说当前使用自动布局生成这张图，再核纯手工声明。",
+      "action": "保留整卷，逐项记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "OP",
+          "status": "usable",
+          "reason": "认可品牌有AI能力与当次只用手动测量可以并存。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-34",
+      "decision": "retain",
+      "evidence": [
+        "CHANGE",
+        "WHY",
+        "PAY",
+        "CHECK"
+      ],
+      "reason": "频次降低、继续使用和保持订阅可同时成立。",
+      "counterevidence": "若文本声明彻底停用且不再订阅，应逐一核对是否指同一期间。",
+      "action": "保留整卷，逐项记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "WHY",
+          "status": "usable",
+          "reason": "频次降低、继续使用和保持订阅可同时成立。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-35",
+      "decision": "exclude",
+      "evidence": [
+        "CHANGE",
+        "WHY",
+        "DEVICE",
+        "CHECK"
+      ],
+      "reason": "指定用途的增量与同一用途当期完全未用直接冲突，核心趋势无法编码。",
+      "counterevidence": "其他用途的单量上升有实据，但未解释被问的苗床图。",
+      "action": "记录核心字段及本版处置依据，整卷剔除。",
+      "cell_review": [
+        {
+          "ref": "CHANGE",
+          "status": "unusable",
+          "reason": "指定用途的增量与同一用途当期完全未用直接冲突，核心趋势无法编码。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-36",
+      "decision": "exclude",
+      "evidence": [
+        "LABEL",
+        "PICK",
+        "AI",
+        "CHECK"
+      ],
+      "reason": "两项均明确否定自己的认同方向，预先指定的核心归因模块失效。",
+      "counterevidence": "笼统肯定只是少解释，本例为两项明确否认。",
+      "action": "记录核心字段及本版处置依据，整卷剔除。",
+      "cell_review": [
+        {
+          "ref": "AI",
+          "status": "unusable",
+          "reason": "两项均明确否定自己的认同方向，预先指定的核心归因模块失效。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-37",
+      "decision": "retain",
+      "evidence": [
+        "LABEL",
+        "PICK",
+        "AI",
+        "JOB"
+      ],
+      "reason": "一个品牌只作肯定回应可隔离，另一个给出具体归因。",
+      "counterevidence": "重复肯定缺少理由，但不能解释成否认产品属于AI。",
+      "action": "保留整卷，逐项记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "AI",
+          "status": "review",
+          "reason": "一个品牌只作肯定回应可隔离，另一个给出具体归因。"
+        }
+      ]
+    },
+    {
+      "case_id": "BND-38",
+      "decision": "retain",
+      "evidence": [
+        "LABEL",
+        "PICK",
+        "JOB",
+        "DEVICE"
+      ],
+      "reason": "参与天数、打开工具和用它完成成图的比例衡量不同事件。",
+      "counterevidence": "关键是分母与事件定义；若都问同类成图，则须再核原文。",
+      "action": "保留整卷，逐项记录可用范围。",
+      "cell_review": [
+        {
+          "ref": "PICK",
+          "status": "usable",
+          "reason": "参与天数、打开工具和用它完成成图的比例衡量不同事件。"
+        }
+      ]
+    }
+  ]
+}

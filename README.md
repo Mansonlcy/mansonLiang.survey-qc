@@ -1,10 +1,18 @@
 # mansonLiang.survey-qc
 
-供消费者研究员使用的问卷质控 Skill。从一份访谈原答、一个量表分数，到当天是否要删掉整份问卷，都能回到同一人的题目和证据。内含跨样本相似筛查、多语原文复核、日批交付、研究员反馈对照，以及24个原创合成案例的题册与参考解答。
+供消费者研究员使用的问卷质控 Skill。从一份访谈原答、一个量表分数，到当天是否要删掉整份问卷，都能回到同一人的题目和证据。内含跨样本相似筛查、多语原文复核、日批交付、研究员反馈对照，以及基础与边界两套合成训练题册。
 
 ## 安装
 
-从[公开发布页](https://github.com/Mansonlcy/mansonLiang.survey-qc/releases/tag/v1.0.0)下载 `mansonLiang.survey-qc-v1.0.0.zip`，解压后将整个 `mansonliang-survey-qc` 文件夹放进当前 Codex 项目的 `.agents/skills/` 下。最终路径应为 `.agents/skills/mansonliang-survey-qc/SKILL.md`。重新打开项目聊天。包名和界面名保留作者拼写，技术调用名采用小写与连字符。
+从[公开发布页](https://github.com/Mansonlcy/mansonLiang.survey-qc/releases/tag/v1.1.0)下载 `mansonLiang.survey-qc-v1.1.0.zip`，解压后将整个 `mansonliang-survey-qc` 文件夹放进当前 Codex 项目的 `.agents/skills/` 下。最终路径应为 `.agents/skills/mansonliang-survey-qc/SKILL.md`。重新打开项目聊天。包名和界面名保留作者拼写，技术调用名采用小写与连字符。
+
+## v1.1 新增
+
+- [经验覆盖表](mansonliang-survey-qc/references/experience-coverage.md)为39项研究经验列出适用条件、容易误剔的反例、训练入口和可执行检查。
+- [跨题与矩阵核对](mansonliang-survey-qc/references/cross-checks.md)从本版题本建立映射，找出需要对读的同品牌订阅、AI工具使用、认知漏采和访谈完成状态。矩阵检查可配置品牌数、全同或部分重复阈值，区分未展示、合法同选与真实疑点。
+- [分模块工作簿](mansonliang-survey-qc/references/module-workbook.md)给每个问题保留原格，交付时可按模块核对哪些废卷实际命中。
+- [反馈对照与本地记忆](mansonliang-survey-qc/references/learning-cycle.md)支持对照同批两版的错判、分层计算，以及新聊天读取项目已确认的经验。
+- [边界盲练](mansonliang-survey-qc/assets/boundary-cases.json)新增38例，与首版24例合计62例。先保存独立结论，再对照参考答案。
 
 ## 第一次使用
 

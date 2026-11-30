@@ -1,0 +1,27 @@
+response_id,respondent_key,comparison_group,question_id,question_text,answer_text,language,source_ref,market,form,wave,window,object,media
+PINE-A-delta_note,PINE-A,delta_note,delta_note,What changed how often you use this tool?,I have no active subscription this month and am using it less.,en,demo-PINE-A!A2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-A-delta,PINE-A,delta,delta,Change in frequency,D,en,demo-PINE-A!B2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-A-plan,PINE-A,plan,plan,Active personal subscription,P,en,demo-PINE-A!C2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-A-action,PINE-A,action,action,Describe the tool and the action you took,I used Willow Desk to generate voice lines for this episode.,en,demo-PINE-A!D2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-A-method,PINE-A,method,method,Creation method in this period,manual,en,demo-PINE-A!E2,fictional-coast,form-r1,practice,exercise-month,,
+PINE-A-ai_scale,PINE-A,ai_scale,ai_scale,Is the named tool an AI tool?,agree,en,demo-PINE-A!F2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-A-ai_note,PINE-A,ai_note,ai_note,Explain your classification,I used its AI voice generator.,en,demo-PINE-A!G2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-A-first_seen,PINE-A,first_seen,first_seen,Had you heard of this brand?,heard,en,demo-PINE-A!H2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-A-later_seen,PINE-A,later_seen,later_seen,Did you select this brand in the repeated prompted list?,0,en,demo-PINE-A!I2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-A-impression_route,PINE-A,impression_route,impression_route,Visibility event for the impression follow-up,skip-choice,en,demo-PINE-A!J2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-A-impression,PINE-A,impression,impression,Brand impression,,en,demo-PINE-A!K2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-A-session_status,PINE-A,session_status,session_status,Recorded interview completion,left,en,demo-PINE-A!L2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-A-interview_route,PINE-A,interview_route,interview_route,Was the interview mandatory for this respondent?,required,en,demo-PINE-A!M2,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-delta_note,PINE-B,delta_note,delta_note,What changed how often you use this tool?,I tested the free tier in spring and then subscribed.,en,demo-PINE-B!A3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-delta,PINE-B,delta,delta,Change in frequency,U,en,demo-PINE-B!B3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-plan,PINE-B,plan,plan,Active personal subscription,P,en,demo-PINE-B!C3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-action,PINE-B,action,action,Describe the tool and the action you took,I trimmed the silence by hand in Willow Desk.,en,demo-PINE-B!D3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-method,PINE-B,method,method,Creation method in this period,manual,en,demo-PINE-B!E3,fictional-coast,form-r1,practice,exercise-month,,
+PINE-B-ai_scale,PINE-B,ai_scale,ai_scale,Is the named tool an AI tool?,agree,en,demo-PINE-B!F3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-ai_note,PINE-B,ai_note,ai_note,Explain your classification,It has a voice generator too.,en,demo-PINE-B!G3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-first_seen,PINE-B,first_seen,first_seen,Had you heard of this brand?,heard,en,demo-PINE-B!H3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-later_seen,PINE-B,later_seen,later_seen,Did you select this brand in the repeated prompted list?,0,en,demo-PINE-B!I3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-impression_route,PINE-B,impression_route,impression_route,Visibility event for the impression follow-up,skip-by-design,en,demo-PINE-B!J3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-impression,PINE-B,impression,impression,Brand impression,,en,demo-PINE-B!K3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-session_status,PINE-B,session_status,session_status,Recorded interview completion,exit-rule,en,demo-PINE-B!L3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound
+PINE-B-interview_route,PINE-B,interview_route,interview_route,Was the interview mandatory for this respondent?,exempt,en,demo-PINE-B!M3,fictional-coast,form-r1,practice,exercise-month,Willow Desk,sound

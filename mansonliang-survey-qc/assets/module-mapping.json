@@ -1,0 +1,12 @@
+{
+  "batch": "wave-b",
+  "raw_sheet": "调查原答",
+  "header_row": 1,
+  "id": "样本键",
+  "language": "zh",
+  "questions": [
+    {"id":"rec1","column":"首提","text":"首先想起什么品牌？","group":"品牌首提","module":"recall"},
+    {"id":"why","column":"推荐理由","text":"请解释这个分数。","group":"推荐原因","module":"survey","also_modules":["comparison"]},
+    {"id":"work","column":"工作用法","text":"这次具体怎样完成工作？","group":"工作步骤","module":"interview","also_modules":["comparison"],"context":{"route_status":{"from":"工作题展示"}}}
+  ]
+}

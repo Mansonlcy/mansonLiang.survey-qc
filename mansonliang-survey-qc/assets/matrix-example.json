@@ -1,0 +1,366 @@
+{
+  "profiles": [
+    {
+      "market": "fictional-inlet",
+      "version": "map-one",
+      "matrix_id": "sounds",
+      "selection_mode": "multi",
+      "min_objects": 3,
+      "min_fraction": 1.0,
+      "option_codes": [
+        "warm",
+        "soft",
+        "bright",
+        "none"
+      ],
+      "display_codes": {
+        "Y": "shown",
+        "N": "hidden",
+        "U": "unknown"
+      },
+      "allowed_patterns": [
+        [
+          "none"
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "market": "fictional-inlet",
+      "version": "map-one",
+      "matrix_id": "sounds",
+      "case_id": "MOSS-1",
+      "wave": "demo-wave",
+      "period": "survey-day",
+      "expected_objects": [
+        "Pine",
+        "Birch",
+        "Hollow",
+        "Dune"
+      ],
+      "roster_ref": "synthetic-route!B2",
+      "rows": [
+        {
+          "object": "Pine",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "warm",
+            "soft"
+          ],
+          "source_ref": "synthetic-audio!C2"
+        },
+        {
+          "object": "Birch",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "soft",
+            "warm"
+          ],
+          "source_ref": "synthetic-audio!D2"
+        },
+        {
+          "object": "Hollow",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "warm",
+            "soft"
+          ],
+          "source_ref": "synthetic-audio!E2"
+        },
+        {
+          "object": "Dune",
+          "display": "N",
+          "offered": [],
+          "selected": [
+            "0"
+          ],
+          "source_ref": "synthetic-audio!F2"
+        },
+        {
+          "object": "Pine",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "warm",
+            "soft"
+          ],
+          "source_ref": "synthetic-audio!H2"
+        }
+      ]
+    },
+    {
+      "market": "fictional-inlet",
+      "version": "map-one",
+      "matrix_id": "sounds",
+      "case_id": "MOSS-2",
+      "wave": "demo-wave",
+      "period": "survey-day",
+      "expected_objects": [
+        "Pine",
+        "Birch",
+        "Hollow",
+        "Dune"
+      ],
+      "roster_ref": "synthetic-route!B3",
+      "rows": [
+        {
+          "object": "Pine",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "none"
+          ],
+          "source_ref": "synthetic-audio!C3"
+        },
+        {
+          "object": "Birch",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "none"
+          ],
+          "source_ref": "synthetic-audio!D3"
+        },
+        {
+          "object": "Hollow",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "none"
+          ],
+          "source_ref": "synthetic-audio!E3"
+        },
+        {
+          "object": "Dune",
+          "display": "N",
+          "offered": [],
+          "selected": [
+            "0"
+          ],
+          "source_ref": "synthetic-audio!F3"
+        },
+        {
+          "object": "Pine",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "none"
+          ],
+          "source_ref": "synthetic-audio!H3"
+        }
+      ]
+    },
+    {
+      "market": "fictional-inlet",
+      "version": "map-one",
+      "matrix_id": "sounds",
+      "case_id": "MOSS-3",
+      "wave": "demo-wave",
+      "period": "survey-day",
+      "expected_objects": [
+        "Pine",
+        "Birch",
+        "Hollow",
+        "Dune"
+      ],
+      "roster_ref": "synthetic-route!B4",
+      "rows": [
+        {
+          "object": "Pine",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "warm",
+            "soft"
+          ],
+          "source_ref": "synthetic-audio!C4"
+        },
+        {
+          "object": "Birch",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "soft",
+            "warm"
+          ],
+          "source_ref": "synthetic-audio!D4"
+        },
+        {
+          "object": "Hollow",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "bright"
+          ],
+          "source_ref": "synthetic-audio!E4"
+        },
+        {
+          "object": "Dune",
+          "display": "N",
+          "offered": [],
+          "selected": [
+            "0"
+          ],
+          "source_ref": "synthetic-audio!F4"
+        },
+        {
+          "object": "Pine",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "warm",
+            "soft"
+          ],
+          "source_ref": "synthetic-audio!H4"
+        }
+      ]
+    },
+    {
+      "market": "fictional-inlet",
+      "version": "map-one",
+      "matrix_id": "sounds",
+      "case_id": "MOSS-4",
+      "wave": "demo-wave",
+      "period": "survey-day",
+      "expected_objects": [
+        "Pine",
+        "Birch",
+        "Hollow",
+        "Dune"
+      ],
+      "roster_ref": "synthetic-route!B5",
+      "rows": [
+        {
+          "object": "Pine",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "warm",
+            "soft"
+          ],
+          "source_ref": "synthetic-audio!C5"
+        },
+        {
+          "object": "Birch",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "soft",
+            "warm"
+          ],
+          "source_ref": "synthetic-audio!D5"
+        },
+        {
+          "object": "Hollow",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": null,
+          "source_ref": "synthetic-audio!E5"
+        },
+        {
+          "object": "Dune",
+          "display": "N",
+          "offered": [],
+          "selected": [
+            "0"
+          ],
+          "source_ref": "synthetic-audio!F5"
+        },
+        {
+          "object": "Pine",
+          "display": "Y",
+          "offered": [
+            "warm",
+            "soft",
+            "bright",
+            "none"
+          ],
+          "selected": [
+            "warm",
+            "soft"
+          ],
+          "source_ref": "synthetic-audio!H5"
+        }
+      ]
+    }
+  ]
+}

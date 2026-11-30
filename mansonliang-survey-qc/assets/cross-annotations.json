@@ -1,0 +1,32 @@
+[
+  {
+    "response_id": "PINE-A-delta_note",
+    "tag": "current_unpaid",
+    "quote": "I have no active subscription this month and am using it less."
+  },
+  {
+    "response_id": "PINE-A-action",
+    "tag": "used_ai_here",
+    "quote": "I used Willow Desk to generate voice lines for this episode."
+  },
+  {
+    "response_id": "PINE-A-ai_note",
+    "tag": "recognizes_ai",
+    "quote": "I used its AI voice generator."
+  },
+  {
+    "response_id": "PINE-B-delta_note",
+    "tag": "product_or_trial",
+    "quote": "I tested the free tier in spring and then subscribed."
+  },
+  {
+    "response_id": "PINE-B-action",
+    "tag": "ordinary_manual_action",
+    "quote": "I trimmed the silence by hand in Willow Desk."
+  },
+  {
+    "response_id": "PINE-B-ai_note",
+    "tag": "recognizes_ai",
+    "quote": "It has a voice generator too."
+  }
+]

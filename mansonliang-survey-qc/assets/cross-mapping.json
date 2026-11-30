@@ -1,0 +1,196 @@
+{
+  "dimensions": {
+    "market": "market",
+    "version": "form",
+    "wave": "wave",
+    "period": "window",
+    "brand": "object",
+    "medium": "media"
+  },
+  "profiles": [
+    {
+      "market": "fictional-coast",
+      "version": "form-r1",
+      "checks": [
+        {
+          "id": "subscription-r1",
+          "kind": "subscription",
+          "roles": {
+            "reason": {
+              "questions": [
+                "delta_note"
+              ]
+            },
+            "direction": {
+              "questions": [
+                "delta"
+              ],
+              "codes": {
+                "more": [
+                  "U"
+                ],
+                "less": [
+                  "D"
+                ],
+                "same": [
+                  "S"
+                ]
+              }
+            },
+            "membership": {
+              "questions": [
+                "plan"
+              ],
+              "codes": {
+                "current": [
+                  "P"
+                ],
+                "former": [
+                  "F"
+                ],
+                "never": [
+                  "N"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "traditional_ai-r1",
+          "kind": "traditional_ai",
+          "roles": {
+            "tool": {
+              "questions": [
+                "action"
+              ]
+            },
+            "branch": {
+              "questions": [
+                "method"
+              ],
+              "codes": {
+                "traditional": [
+                  "manual"
+                ],
+                "other": [
+                  "mixed"
+                ]
+              },
+              "shared": [
+                "brand",
+                "medium"
+              ]
+            },
+            "recognition": {
+              "questions": [
+                "ai_scale"
+              ],
+              "codes": {
+                "agree": [
+                  "agree"
+                ],
+                "other": [
+                  "neutral",
+                  "disagree"
+                ]
+              }
+            },
+            "attribution": {
+              "questions": [
+                "ai_note"
+              ]
+            }
+          }
+        },
+        {
+          "id": "awareness_route-r1",
+          "kind": "awareness_route",
+          "roles": {
+            "prior": {
+              "questions": [
+                "first_seen"
+              ],
+              "codes": {
+                "recognized": [
+                  "heard"
+                ],
+                "unrecognized": [
+                  "no"
+                ]
+              }
+            },
+            "later": {
+              "questions": [
+                "later_seen"
+              ],
+              "codes": {
+                "selected": [
+                  "1"
+                ],
+                "omitted": [
+                  "0"
+                ]
+              }
+            },
+            "route": {
+              "questions": [
+                "impression_route"
+              ],
+              "codes": {
+                "skipped_by_choice": [
+                  "skip-choice"
+                ],
+                "exempt": [
+                  "skip-by-design"
+                ],
+                "shown": [
+                  "shown"
+                ]
+              }
+            },
+            "followup": {
+              "questions": [
+                "impression"
+              ]
+            }
+          }
+        },
+        {
+          "id": "completion-r1",
+          "kind": "completion",
+          "roles": {
+            "status": {
+              "questions": [
+                "session_status"
+              ],
+              "codes": {
+                "complete": [
+                  "sent"
+                ],
+                "incomplete": [
+                  "left"
+                ],
+                "conditional_end": [
+                  "exit-rule"
+                ]
+              }
+            },
+            "route": {
+              "questions": [
+                "interview_route"
+              ],
+              "codes": {
+                "required": [
+                  "required"
+                ],
+                "exempt": [
+                  "exempt"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

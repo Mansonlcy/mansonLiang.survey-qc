@@ -1,0 +1,13 @@
+{
+  "project": "audio-demo",
+  "lesson_id": "trial-vs-active-pass",
+  "revision": 1,
+  "previous_sha256": null,
+  "status": "trial",
+  "scope": "虚构声音软件项目，同一工具的当期付费分群",
+  "source": "合成练习反馈，由项目研究员说明付款人、时期和会员口径",
+  "evidence": "演练A：本人说本月没订阅，但在同一工具当期个人订阅题选择了已订阅。",
+  "counterexample": "演练B：先用免费版，后来本人订阅。同一月发生两种经历可以成立。",
+  "next_check": "下一批复核相同品牌与时期的会员声明，核实谁付费再决定是否影响分群。",
+  "validation": "训练用示例；待新批在反馈前冻结预测并做独立对照。"
+}
